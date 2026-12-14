@@ -1,0 +1,5 @@
+AI & Software Tool Disclosure
+
+EPAM Ketcher (Online Web Editor): Used to construct and export clean 2D bond-line/skeletal structures for all 10 assigned compounds.
+
+AI Assistant (Gemini): Used to organize the workflow, verify atom counts/valences, and format the condensed structural formulas. All chemical structures, lone pairs, and connectivities were independently verified against course materials before submission.
